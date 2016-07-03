@@ -16,7 +16,7 @@ At the end of this bridge course, students will be able to gain knowledge about 
 
 Content:
 
-1.	Circuit Elements and Kirchhoff’s Laws				       6 hours
+1.	Circuit Elements and Kirchhoff’s Laws				                      6 hours
 
 1.1	Voltage, Current		
 
@@ -34,7 +34,7 @@ Content:
 
 1.6	Kirchhoff’s current and voltage laws
 
-2.	Numerical methods on Circuits					       2 hours
+2.	Numerical methods on Circuits					                           2 hours
 
 2.1	Thevenin Theorem
 
@@ -42,7 +42,7 @@ Content:
 
 
 
- 3.	Basic Semiconductor Physics						7 hours
+ 3       Basic Semiconductor Physics						                   7 hours
 
 
 3.1	Bonding forces in solids and Energy Bands
