@@ -40,7 +40,7 @@ Content:
 
 2.2	Norton Theorem
 
-3.	Basic Semiconductor Physics						7 hours
+ 3.	Basic Semiconductor Physics						7 hours
 
 3.1	Bonding forces in solids and Energy Bands
 
